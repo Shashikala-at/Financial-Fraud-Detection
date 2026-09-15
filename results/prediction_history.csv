@@ -1,0 +1,3 @@
+Timestamp,Transaction_Amount,Merchant_Category,Payment_Method,Device_Type,Location,International,Previous_Transactions,Average_Spend,Account_Age_Days,Suspicious_Keyword,Fraud_Probability,Risk_Level,Prediction
+2026-09-15 12:43:47.608086,1000.0,Grocery,Credit Card,Mobile,Bangalore,No,8,1000.0,300,No,17.0,MEDIUM,Fraud
+2026-09-15 12:45:57.721439,95000.0,Electronics,Credit Card,Mobile,Other,Yes,2,1500.0,30,Yes,25.0,HIGH,Fraud
